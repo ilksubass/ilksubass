@@ -1,16 +1,47 @@
-## Hi there 👋
+# Merhaba, ben İlksu! 👋
 
-<!--
-**ilksubass/ilksubass** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Bilgisayar Programcılığı Öğrencisi | Geleceğin Yazılım Mühendisi
 
-Here are some ideas to get you started:
+Yazılım geliştirmeye, teknolojiye ve sürekli öğrenmeye ilgi duyan bir bilgisayar programcılığı öğrencisiyim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Yeni fikirler üretmeyi, öğrendiklerimi projelere dönüştürmeyi ve kendimi her geçen gün geliştirmeyi seviyorum. Hedefim, akademik yolculuğuma mühendislik alanında devam ederken gerçek problemlere çözüm üreten yazılımlar geliştirmek.
+
+### 🚀 Üzerinde Çalıştıklarım
+
+- **GıdaAnalizPlatformu:** Tarımsal üretim maliyetleri, gıda fiyatları ve tedarik zinciri üzerine geliştirdiğim Python projesi.
+- Yazılım mimarisi ve veritabanı yönetimi alanlarında kendimi geliştiriyorum.
+- Veri analizi, otomasyon ve masaüstü uygulama geliştirme konularını keşfediyorum.
+- Teknolojiyi gerçek hayatın ihtiyaçlarıyla buluşturan projeler üretiyorum.
+
+### 💻 Teknolojiler ve Araçlar
+
+
+
+
+
+\
+
+
+### 🌱 Kendimi Geliştirdiğim Alanlar
+
+- Python ile yazılım geliştirme
+- Nesne yönelimli programlama
+- Yazılım mimarisi ve temiz kod prensipleri
+- Veritabanı tasarımı ve yönetimi
+- Veri analizi ve görselleştirme
+- Yazılım mühendisliği
+
+### 📌 Öne Çıkan Projem
+
+[**🌾 GıdaAnalizPlatformu**](https://github.com/ilksubass/GidaAnalizPlatformu)
+
+Türkiye'de tarımsal üretim maliyetlerini, gıda fiyatlarını ve tedarik zinciri risklerini analiz etmeyi amaçlayan Python tabanlı bir platform. Çiftçilerin üretim süreçlerini daha iyi takip edebilmelerine yardımcı olacak kapsamlı bir sistem geliştirmeyi hedefliyorum.
+
+### 📫 Bana Ulaşın
+
+
+
+---
+
+*"Sürekli öğren, cesurca üret ve gelecekte iz bırak."*
+
